@@ -1,0 +1,29 @@
+{
+  "api": {
+    "baseurl": "https://api.example.com/v1"
+  },
+  "oldbatches": {
+    "url": "https://api.example.com/oldbatches"
+  },
+  "keygen": {
+    "on": false
+  },
+  "maintenance": {
+    "enabled": false,
+    "msg": "Server is currently under maintenance. Please try again later.",
+    "time": "10:00 PM"
+  },
+  "update": {
+    "version": "2.1.0",
+    "msg": "- Fixed login crash on Android 14\n- Improved API response speed by 40%\n- New dark mode support added\n- Resolved notification delay issue\n- Updated dependency libraries to latest versions"
+  },
+  "app_controls": {
+    "mission_jeet": true,
+    "topper": true
+  },
+  "support": {
+    "tg_channel": "https://t.me/yourchannel",
+    "wp_channel": "https://wa.me/1234567890",
+    "support_bot": "https://t.me/supportbot"
+  }
+}
