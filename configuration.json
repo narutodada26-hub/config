@@ -1,9 +1,9 @@
 {
   "api": {
-    "baseurl": "https://api.example.com/v1"
+    "baseurl": ""
   },
   "oldbatches": {
-    "url": "https://api.example.com/oldbatches"
+    "url": ""
   },
   "keygen": {
     "on": false
@@ -14,7 +14,7 @@
     "time": "10:00 PM"
   },
   "update": {
-    "version": "2.1.0",
+    "version": "1.0.0",
     "msg": "- Fixed login crash on Android 14\n- Improved API response speed by 40%\n- New dark mode support added\n- Resolved notification delay issue\n- Updated dependency libraries to latest versions"
   },
   "app_controls": {
@@ -22,8 +22,8 @@
     "next_topper": true
   },
   "support": {
-    "tg_channel": "https://t.me/yourchannel",
-    "wp_channel": "https://wa.me/1234567890",
-    "support_bot": "https://t.me/supportbot"
+    "tg_channel": "https://t.me/studystark",
+    "wp_channel": "https://t.me/csvpstudios",
+    "support_bot": "https://t.me/StudyStarkHelp_Bot"
   }
 }
