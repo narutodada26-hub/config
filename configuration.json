@@ -3,8 +3,11 @@
     "1": "https://ntapi-xf6k.onrender.com/"
     "2": "https://ntapi-48fce.containers.snapdeploy.app/"
   },
-  "oldbatches": {
+  "ntoldbatches": {
     "url": "https://raw.githubusercontent.com/dhurandharjaiho90-source/DORA-KA-LORA-/refs/heads/main/old_courses.json"
+  },
+  "mjoldbatches": {
+    "url": "null"
   },
   "keygen": {
     "on": false
