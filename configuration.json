@@ -1,9 +1,10 @@
 {
   "api": {
-    "baseurl": ""
+    "1": "https://ntapi-xf6k.onrender.com/"
+    "2": "https://ntapi-48fce.containers.snapdeploy.app/"
   },
   "oldbatches": {
-    "url": ""
+    "url": "https://raw.githubusercontent.com/dhurandharjaiho90-source/DORA-KA-LORA-/refs/heads/main/old_courses.json"
   },
   "keygen": {
     "on": false
@@ -22,8 +23,8 @@
     "next_topper": true
   },
   "support": {
-    "tg_channel": "https://t.me/studystark",
-    "wp_channel": "https://t.me/csvpstudios",
-    "support_bot": "https://t.me/StudyStarkHelp_Bot"
+    "tg_channel": "https://t.me/onetopper",
+    "wp_channel": "https://t.me/onetopper",
+    "support_bot": "https://t.me/"
   }
 }
