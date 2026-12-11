@@ -24,12 +24,12 @@
   "app_controls": {
     "mission_jeet": {
       "enabled": true,
-      "login": false,
+      "login": true,
       "keygen": false
     },
     "next_topper": {
       "enabled": true,
-      "login": false,
+      "login": true,
       "keygen": false
     }
   },
