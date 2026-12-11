@@ -22,8 +22,16 @@
     "msg": "- Fixed login crash on Android 14\n- Improved API response speed by 40%\n- New dark mode support added\n- Resolved notification delay issue\n- Updated dependency libraries to latest versions"
   },
   "app_controls": {
-    "mission_jeet": true,
-    "next_topper": true
+    "mission_jeet": {
+      "enabled": true,
+      "login": false,
+      "keygen": false
+    },
+    "next_topper": {
+      "enabled": true,
+      "login": false,
+      "keygen": false
+    }
   },
   "support": {
     "tg_channel": "https://t.me/onetopper",
