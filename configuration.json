@@ -1,7 +1,7 @@
 {
   "api": {
     "1": "https://csvpntapi.onrender.com/",
-    "2": "https://ntapi-48fce.containers.snapdeploy.app/"
+    "2": "https://csvpntapi-cd662.containers.snapdeploy.app/"
   },
   "ntoldbatches": {
     "url": "https://narutodada26-hub.github.io/config/old_courses.json"
