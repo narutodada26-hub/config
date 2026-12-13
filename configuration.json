@@ -13,9 +13,9 @@
     "on": false
   },
   "maintenance": {
-    "enabled": false,
-    "msg": "Server is currently under maintenance. Please try again later.",
-    "time": "10:00 PM"
+    "enabled": true,
+    "msg": "𝗧𝗲𝘀𝘁𝗶𝗻𝗴 𝗸𝗮𝗿 𝗿𝗮𝗵𝗮 𝗵𝘂𝗻 𝗚𝗵𝗲𝗲 𝗸𝗵𝗮𝘁𝗮𝗺",
+    "time": "12:00 PM"
   },
   "update": {
     "version": "1.0.0",
