@@ -13,8 +13,8 @@
     "on": false
   },
   "maintenance": {
-    "enabled": true,
-    "msg": "𝗧𝗲𝘀𝘁𝗶𝗻𝗴 𝗸𝗮𝗿 𝗿𝗮𝗵𝗮 𝗵𝘂𝗻 𝗚𝗵𝗲𝗲 𝗸𝗵𝗮𝘁𝗮𝗺",
+    "enabled": false,
+    "msg": "We'll be back soon at 12 PM , we'll drop a msg for that.",
     "time": "12:00 PM"
   },
   "update": {
