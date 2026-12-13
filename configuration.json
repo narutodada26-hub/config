@@ -25,12 +25,12 @@
     "mission_jeet": {
       "enabled": true,
       "login": true,
-      "keygen": false
+      "keygen": true
     },
     "next_topper": {
       "enabled": true,
       "login": true,
-      "keygen": false
+      "keygen": true
     }
   },
   "support": {
