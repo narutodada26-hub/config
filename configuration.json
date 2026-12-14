@@ -10,9 +10,9 @@
     "url": "null"
   },
   "maintenance": {
-    "enabled": false,
-    "msg": "We'll be back soon at 12 PM , we'll drop a msg for that.",
-    "time": "12:00 PM"
+    "enabled": true,
+    "msg": "Just a some minutes maintenance , will be back soon !!",
+    "time": "3:00 PM"
   },
   "update": {
     "version": "1.0.0",
