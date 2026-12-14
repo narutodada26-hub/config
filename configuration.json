@@ -10,7 +10,7 @@
     "url": "null"
   },
   "maintenance": {
-    "enabled": true,
+    "enabled": false,
     "msg": "Just a some minutes maintenance , will be back soon !!",
     "time": "3:00 PM"
   },
