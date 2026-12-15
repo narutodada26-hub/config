@@ -37,7 +37,7 @@
     "next_topper": {
       "enabled": true,
       "login": true,
-      "keygen": true
+      "keygen": false
     }
   },
   "support": {
