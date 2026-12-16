@@ -36,7 +36,7 @@
     },
     "next_topper": {
       "enabled": true,
-      "login": false,
+      "login": true,
       "keygen": false
     }
   },
