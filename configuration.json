@@ -36,8 +36,8 @@
     },
     "next_topper": {
       "enabled": true,
-      "login": true,
-      "keygen": true
+      "login": false,
+      "keygen": false
     }
   },
   "support": {
