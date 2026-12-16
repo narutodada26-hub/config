@@ -1,8 +1,7 @@
 {
   "api": {
     "1": "https://csvpntapi.onrender.com/",
-    "2": "https://csvpntapi-cd662.containers.snapdeploy.app/",
-    "3": "https://csvpntapi.vercel.app/"
+    "2": "https://csvpntapi.vercel.app/"
   },
   "ntoldbatches": {
     "url": "https://narutodada26-hub.github.io/config/old_courses.json"
