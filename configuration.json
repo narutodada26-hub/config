@@ -30,7 +30,7 @@
   "app_controls": {
     "mission_jeet": {
       "enabled": true,
-      "login": true,
+      "login": false,
       "keygen": false
     },
     "next_topper": {
