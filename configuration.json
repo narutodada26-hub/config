@@ -21,13 +21,13 @@
   "app_controls": {
     "mission_jeet": {
       "enabled": true,
-      "login": false,
-      "keygen": false
+      "login": true,
+      "keygen": true
     },
     "next_topper": {
       "enabled": true,
-      "login": false,
-      "keygen": false
+      "login": true,
+      "keygen": true
     }
   },
   "app_home_banner_carousel": {
